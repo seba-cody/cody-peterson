@@ -94,6 +94,13 @@ const globalSchema = {
     },
     {
       '@type': 'Organization',
+      '@id': 'https://sebas.health/#organization',
+      name: 'Sebas', url: 'https://sebas.health/',
+      description: 'Journal of Jungian analysis, graduate school, and analyst training by Cody Peterson.',
+      founder: { '@id': 'https://www.cody-peterson.com/#person' },
+    },
+    {
+      '@type': 'Organization',
       name: 'City Seamless Rain Gutter', url: 'https://www.cityseamless.com/',
       founder: { '@id': 'https://www.cody-peterson.com/#person' },
     },
@@ -133,6 +140,7 @@ const globalSchema = {
         { '@type': 'PropertyValue', propertyID: 'ORCID', value: '0009-0009-2028-0154', url: 'https://orcid.org/0009-0009-2028-0154' },
       ],
       sameAs: [
+        'https://profile.google.com/@alkyarchetype',
         'https://www.chironpublications.com/product-category/authors/peterson-cody/',
         'https://www.researchgate.net/profile/Cody-Peterson-6/research',
         'https://scholar.google.com/citations?user=a8xhFSgAAAAJ',
@@ -304,11 +312,13 @@ const globalSchema = {
       <div class="footer-lists">
         <ul class="footer-links">
           <li><a href="https://www.seba.health">Seba.Health</a></li>
+          <li><a href="https://sebas.health/">Sebas</a></li>
           <li>Logoi, coming soon</li>
           <li><a href="https://www.cityseamless.com">City Seamless</a></li>
           <li><a href="https://www.702alliance.com">702 Alliance</a></li>
         </ul>
         <ul class="footer-links">
+          <li><a href="https://profile.google.com/@alkyarchetype" rel="me noopener" target="_blank">Google</a></li>
           <li><a href="https://x.com/AlkyArchetype" rel="me noopener" target="_blank">X</a></li>
           <li><a href="https://www.youtube.com/@cody-peterson-author" rel="me noopener" target="_blank">YouTube</a></li>
           <li><a href="https://orcid.org/0009-0009-2028-0154" rel="me noopener" target="_blank">ORCID</a></li>
