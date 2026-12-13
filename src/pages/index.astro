@@ -1,67 +1,203 @@
 ---
 import Base from '../layouts/Base.astro';
 import { ironThumos } from '../data/iron-thumos';
-const jsonLd = {
-  '@context': 'https://schema.org', '@type': 'ProfilePage',
-  '@id': 'https://www.cody-peterson.com/#profilepage',
+
+const webPageSchema = {
+  '@type': 'ProfilePage',
   mainEntity: { '@id': 'https://www.cody-peterson.com/#person' },
-  dateModified: '2026-12-08',
-  significantLink: ['https://www.cody-peterson.com/research/', 'https://www.cody-peterson.com/book/', 'https://www.seba.health/', 'https://sebas.health/'],
+  dateModified: '2026-12-13',
+  significantLink: [
+    'https://www.cody-peterson.com/research/',
+    'https://www.cody-peterson.com/ventures/',
+    'https://www.cody-peterson.com/writing/',
+    'https://www.cody-peterson.com/book/',
+    'https://www.seba.health/',
+    'https://www.seba.health/about/editor/',
+    'https://logoi.health/',
+    'https://sebas.health/',
+    'https://www.cityseamless.com/',
+    'https://702alliance.com/',
+  ],
 };
 const doi = `https://doi.org/${ironThumos.doi}`;
 ---
-<Base title="Cody Peterson" seoTitle="Cody Peterson | Writer, depth psychology researcher, Homer" description="Cody Peterson is a writer and depth psychology researcher. Recovery, Jung, Homer, and the essay The Iron Thūmos and the Empty Vessel, open access in Jung Journal." jsonLd={jsonLd} noSuffix>
+<Base
+  title="Cody Peterson"
+  seoTitle="Cody Peterson | Writer, depth psychology researcher, builder"
+  description="Cody Peterson is a writer, depth psychology researcher, and Las Vegas business owner. Books, open-access Homeric scholarship, open datasets, City Seamless, 702 Alliance, Seba.Health, Logoi, and Sebas."
+  webPageSchema={webPageSchema}
+  noSuffix
+>
 
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-text">
+      <span class="hero-eyebrow">Writer · Depth Psychology Researcher · Founder</span>
       <h1 id="hero-title">Cody Peterson is a trickster.</h1>
       <div class="hero-prose">
-        <p>I got sober on a curb outside the Hard Rock in Las Vegas on March 4, 2013. I was thirty-four, homeless, with warrants in four states. I haven't had a drink or a drug since.</p>
+        <p>I got sober on a curb outside the Hard Rock in Las Vegas on March 4, 2013. I was thirty-four, homeless, with warrants in four states. I haven’t had a drink or a drug since.</p>
         <p>Five or six years into sobriety I went back to books. Campbell first, then Jung, then Homer, who turned out to have an older language for the things I had been living through: feeling, endurance, the soul. That is what I write about now.</p>
-        <p>I own a rain gutter company in Las Vegas and I still handle the sales. I study psychology at the University of Utah and start a master's at Adams State in fall 2027. In between I build things: <a href="https://www.seba.health/">Seba.Health</a>, a depth psychology library and directory, and Logoi, a workbench for reading Greek. My wife and I lived next to Zion for five years. I go back to the canyons whenever I can.</p>
+        <p>I own <a href="https://www.cityseamless.com/">City Seamless</a> in Las Vegas and still handle the sales, run <a href="https://702alliance.com/">702 Alliance</a> for local trades, study psychology at the University of Utah, and start a master’s at Adams State in fall 2027. Alongside the trades I build <a href="https://www.seba.health/">Seba.Health</a>, <a href="https://logoi.health/">Logoi</a>, and <a href="https://sebas.health/">Sebas</a>. My wife and I lived next to Zion for five years. I go back to the canyons whenever I can.</p>
+      </div>
+      <div class="actions hero-ctas">
+        <a class="button" href="/research/">Scholarship &amp; open data</a>
+        <a class="button-ghost" href="/ventures/">Companies &amp; platforms</a>
       </div>
     </div>
-    <span class="moon hero-moon" aria-hidden="true"></span>
-    <div class="hero-figure">
-      <figure class="hero-portrait">
-        <img src="/images/life/waterfall-portrait-1200.jpg" srcset="/images/life/waterfall-portrait-1200.jpg 900w, /images/life/waterfall-portrait.jpg 1500w" sizes="(min-width: 1000px) 380px, 80vw" width="900" height="1200" alt="Cody in a bucket hat, sitting beside a waterfall in a slot canyon" fetchpriority="high" />
-        <figcaption>Somewhere wet in southern Utah.</figcaption>
-      </figure>
+
+    <div class="hero-rail">
+      <span class="moon hero-moon" aria-hidden="true"></span>
+      <div class="hero-figure">
+        <figure class="hero-portrait">
+          <img
+            src="/images/life/waterfall-portrait-1200.jpg"
+            srcset="/images/life/waterfall-portrait-1200.jpg 900w, /images/life/waterfall-portrait.jpg 1500w"
+            sizes="(min-width: 980px) 340px, 84vw"
+            width="900"
+            height="1200"
+            alt="Cody in a bucket hat, sitting beside a waterfall in a slot canyon"
+            fetchpriority="high"
+          />
+          <figcaption>Somewhere wet in southern Utah.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="two-wing-wrap" aria-labelledby="wings-title">
+    <div class="two-wing-head">
+      <div>
+        <span class="eyebrow">Two wings of the work</span>
+        <h2 id="wings-title">Hands on roofs. Eyes on Greek.</h2>
+      </div>
+      <p class="two-wing-sub">Everything I make belongs to one of two tracks: independent companies and open-source platforms, or scholarship rooted in ancient language and recovery.</p>
+    </div>
+
+    <div class="two-wing">
+      <article class="wing-card">
+        <div>
+          <span class="wing-eyebrow">Wing I · Scholarship &amp; Writing</span>
+          <h3>Books, papers &amp; open data</h3>
+          <p class="wing-lead">Close reading of Homer joined to reproducible corpus counts, published open-access essays, and public Zenodo datasets.</p>
+          <ul class="wing-list">
+            <li>
+              <span class="wing-item-title"><a href="/iron-thumos/">The Iron Thūmos and the Empty Vessel</a></span>
+              <span class="wing-item-tag">Jung Journal · 2026</span>
+              <p class="wing-item-desc">Open-access essay on Homer, endurance, and Jung’s <em>Answer to Job</em>.</p>
+            </li>
+            <li>
+              <span class="wing-item-title"><a href="/research/#forthcoming">Alas, the Gods Aren’t Real</a></span>
+              <span class="wing-item-tag">Forthcoming · JAAH 18.1</span>
+              <p class="wing-item-desc">Art-based research essay on spirit, recovery, and the mortal ground of value.</p>
+            </li>
+            <li>
+              <span class="wing-item-title"><a href="/research/#datasets">Homeric Soul-Organ Relations (v1.3.1)</a></span>
+              <span class="wing-item-tag">Zenodo &amp; GitHub</span>
+              <p class="wing-item-desc">106 tables, 4,514 verse-anchored rows, and 1,070 governed adjudications across the <em>Iliad</em> and <em>Odyssey</em>.</p>
+            </li>
+            <li>
+              <span class="wing-item-title"><a href="/book/">The Shadow of a Figure of Light</a></span>
+              <span class="wing-item-tag">Chiron · 2024</span>
+              <p class="wing-item-desc">Jung, Bill Wilson, and the archetype of the Alcoholic.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="wing-foot">
+          <a class="action-link" href="/research/">Full research record &rarr;</a>
+          <a class="action-link" href="/writing/">Essays &amp; notes &rarr;</a>
+        </div>
+      </article>
+
+      <article class="wing-card">
+        <div>
+          <span class="wing-eyebrow">Wing II · Companies &amp; Platforms</span>
+          <h3>Trades, local networks &amp; tools</h3>
+          <p class="wing-lead">Operating home-service companies in the Las Vegas Valley alongside source-anchored platforms for depth psychology and ancient languages.</p>
+          <ul class="wing-list">
+            <li>
+              <span class="wing-item-title"><a href="https://www.cityseamless.com/">City Seamless</a></span>
+              <span class="wing-item-tag">Las Vegas · Est. 2019</span>
+              <p class="wing-item-desc">Rain gutters, roofing, and patio covers across southern Nevada, backed by in-house AI operations.</p>
+            </li>
+            <li>
+              <span class="wing-item-title"><a href="https://702alliance.com/">702 Alliance &amp; Alliance Network</a></span>
+              <span class="wing-item-tag">Local Networks</span>
+              <p class="wing-item-desc">Hand-vetted, numbered registers of locally owned businesses built to make skilled independents visible.</p>
+            </li>
+            <li>
+              <span class="wing-item-title"><a href="https://www.seba.health/">Seba.Health</a></span>
+              <span class="wing-item-tag">Depth Psychology</span>
+              <p class="wing-item-desc">Practitioner directory, dream archive, and Sebastian AI, operated on a not-for-profit basis.</p>
+            </li>
+            <li>
+              <span class="wing-item-title"><a href="https://logoi.health/">Logoi</a> &amp; <a href="https://sebas.health/">Sebas</a></span>
+              <span class="wing-item-tag">Live Platforms</span>
+              <p class="wing-item-desc">Logoi is a source-locked philology research hub; Sebas is my field journal on analysis and graduate training.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="wing-foot">
+          <a class="action-link" href="/ventures/">Explore all companies &amp; platforms &rarr;</a>
+        </div>
+      </article>
     </div>
   </section>
 
   <section class="title-page" aria-labelledby="new-title">
-    <h2 id="new-title">New</h2>
+    <div class="title-page-head">
+      <span class="eyebrow" id="new-title">Featured Essay</span>
+      <span class="title-page-badge">Open Access · DOI 10.1080/19342039.2026.2670265</span>
+    </div>
     <p class="citation">
       <span class="tp-title">The Iron Thūmos and the Empty Vessel:</span>
       <span class="tp-sub">A Homeric Response to “Answer to Job.”</span>
-      <span class="tp-journal"><em>Jung Journal: Culture &amp; Psyche</em> 20(3), September 2026. Open access.</span>
+      <span class="tp-journal"><em>Jung Journal: Culture &amp; Psyche</em> 20(3), 103–117 · September 2026</span>
     </p>
     <div class="tp-body">
       <figure class="epigraph">
         <blockquote class="greek" lang="grc"><p><span class="colon">τέτλαθι δή, κραδίη·</span> <span class="colon">καὶ κύντερον ἄλλο ποτʼ ἔτλης.</span></p></blockquote>
         <figcaption><span class="epigraph-translation">“Endure now, my kradiē; you endured something even more dog-like than this before.”</span><cite><em>Odyssey</em> 20.18, trans. Cody Peterson</cite></figcaption>
       </figure>
-      <p class="tp-lede">Why does Odysseus turn down immortality? Homer's answer is in his grammar, and it turns out to be a reply to Jung's hardest book.</p>
-      <p class="actions"><a class="button" href={doi}>Read it at the journal, free</a><a href="/iron-thumos/">About the essay</a></p>
-      <p class="post-link"><a href="/writing/learning-to-feel/">Learning to Feel</a>, on how I came to the essay.</p>
+      <p class="tp-lede">Why does Odysseus turn down immortality? Homer’s answer is in his grammar, and it turns out to be a reply to Jung’s hardest book.</p>
+      <p class="actions">
+        <a class="button" href={doi}>Read it at the journal, free</a>
+        <a class="action-link" href="/iron-thumos/">About the essay</a>
+      </p>
+      <p class="post-link"><a href="/writing/learning-to-feel/">Learning to Feel</a> — on how I came to the essay.</p>
     </div>
   </section>
 
   <figure class="plate">
-    <img src="/images/life/coffee-is-love-summit-1200.jpg" srcset="/images/life/coffee-is-love-summit-1200.jpg 1200w, /images/life/coffee-is-love-summit.jpg 2000w" sizes="(min-width: 1296px) 1200px, 100vw" width="1200" height="900" alt="Cody in a climbing helmet that reads Coffee is Love, grinning above Zion Canyon" loading="lazy" />
+    <img
+      src="/images/life/coffee-is-love-summit-1200.jpg"
+      srcset="/images/life/coffee-is-love-summit-1200.jpg 1200w, /images/life/coffee-is-love-summit.jpg 2000w"
+      sizes="(min-width: 1296px) 1200px, 100vw"
+      width="1200"
+      height="900"
+      alt="Cody in a climbing helmet that reads Coffee is Love, grinning above Zion Canyon"
+      loading="lazy"
+    />
     <figcaption>The helmet says what it says.</figcaption>
   </figure>
 
   <section class="home-band" aria-labelledby="writing-title">
-    <h2 id="writing-title">Writing</h2>
+    <div class="band-head">
+      <span class="eyebrow">Selected Bibliography</span>
+      <h2 id="writing-title">Writing</h2>
+    </div>
     <div class="band-main">
       <ol class="writing">
+        <li>
+          <span class="year">Forthcoming</span>
+          <div>
+            <p>Alas, the Gods Aren’t Real: An Earthly Quest and the Discovery of Value. <em>Journal of Applied Arts &amp; Health</em> 18(1) (Intellect Books). Accepted art-based research essay on recovery, spiritual bypass, and mortal value.</p>
+            <p class="entry-links"><a href="/research/#forthcoming">Details</a><a href="/writing/">Writing index</a></p>
+          </div>
+        </li>
         <li>
           <span class="year">2026</span>
           <div>
             <p>The Iron Thūmos and the Empty Vessel: A Homeric Response to “Answer to Job.” <em>Jung Journal: Culture &amp; Psyche</em> 20(3), 103–117. Open access.</p>
-            <p class="entry-links"><a href={doi}>Read at the journal</a><a href="/iron-thumos/">Details</a></p>
+            <p class="entry-links"><a href={doi}>Read at the journal</a><a href="/iron-thumos/">Details</a><a href="/research/#datasets">Open datasets</a></p>
           </div>
         </li>
         <li>
@@ -77,7 +213,7 @@ const doi = `https://doi.org/${ironThumos.doi}`;
             <a href="/book/" class="cover"><img src="/images/book-cover.jpg" width="300" height="454" alt="Cover of The Shadow of a Figure of Light" loading="lazy" /></a>
             <div>
               <p><em>The Shadow of a Figure of Light: The Archetype of the Alcoholic and the Journey to Enlightenment.</em> Chiron Publications. Jung, Bill Wilson, and the Twelve Steps, written from inside recovery.</p>
-              <p class="entry-links"><a href="/book/">About the book</a></p>
+              <p class="entry-links"><a href="/book/">About &amp; signed copies</a></p>
               <blockquote>
                 <p>“It rests on the solid foundations of careful scholarship and personal experience.”</p>
                 <footer>Murray Stein, on <em>The Shadow of a Figure of Light</em></footer>
@@ -86,40 +222,67 @@ const doi = `https://doi.org/${ironThumos.doi}`;
           </div>
         </li>
       </ol>
-      <p>A follow-up essay is under review. A second book is underway.</p>
+      <p class="muted">Four further Homeric philology and open-data papers are under peer review. A second book is underway.</p>
     </div>
   </section>
 
   <div class="split">
     <div class="split-text">
       <section aria-labelledby="working-title">
-        <h2 id="working-title">What I'm working on</h2>
-        <p>In <em>Odyssey</em> 20, Odysseus tells his own heart to endure. I count how Homer's words for suffering and enduring are shared out between gods and mortals, and I ask what that says about where value comes from. I use AI to search, sort, and check. The readings, and the mistakes, are mine.</p>
-        <p><a href="/research/">The research, in detail</a></p>
+        <span class="eyebrow">Current Inquiry</span>
+        <h2 id="working-title">What I’m working on</h2>
+        <p>In <em>Odyssey</em> 20, Odysseus tells his own heart to endure. I count how Homer’s words for suffering and enduring are shared out between gods and mortals, publish the full token-level ledger on Zenodo and GitHub, and ask what that says about where value comes from. I use AI to search, sort, and test claims against the Greek. The readings, and the mistakes, are mine.</p>
+        <p><a class="action-link" href="/research/">The research &amp; open data, in detail &rarr;</a></p>
       </section>
       <section aria-labelledby="talks-title">
-        <h2 id="talks-title">Talks</h2>
-        <p>I teach and talk about recovery, dreams, and Homer. In October 2025 I taught an online lecture for the C.G. Jung Institute Zürich on the archetype of the Alcoholic. Fourteen recordings are in the lecture archive.</p>
-        <p class="entry-links actions"><a href="/videos/">Lectures and workshops</a><a href="/media/">Interviews and podcasts</a></p>
+        <span class="eyebrow">Speaking &amp; Press</span>
+        <h2 id="talks-title">Talks &amp; interviews</h2>
+        <p>I teach and talk about recovery, dreams, and Homer—including an online lecture for the C.G. Jung-Institut Zürich, a University of Utah <em>Humans of the U</em> profile, two appearances on the Bear Psychology Radio Show, and an upcoming paper at the AAR Western Region conference in Berkeley (March 2027).</p>
+        <p class="actions"><a class="action-link" href="/videos/">Lectures and workshops</a><a class="action-link" href="/media/">Interviews and press</a></p>
       </section>
     </div>
     <figure>
-      <img src="/images/life/red-cliffs-alpenglow-1200.jpg" srcset="/images/life/red-cliffs-alpenglow-1200.jpg 900w, /images/life/red-cliffs-alpenglow.jpg 1500w" sizes="(min-width: 900px) 460px, 100vw" width="900" height="1200" alt="Red sandstone cliffs lit orange at sunset above a stand of junipers" loading="lazy" />
+      <img
+        src="/images/life/red-cliffs-alpenglow-1200.jpg"
+        srcset="/images/life/red-cliffs-alpenglow-1200.jpg 900w, /images/life/red-cliffs-alpenglow.jpg 1500w"
+        sizes="(min-width: 900px) 460px, 100vw"
+        width="900"
+        height="1200"
+        alt="Red sandstone cliffs lit orange at sunset above a stand of junipers"
+        loading="lazy"
+      />
       <figcaption>Last light on the red cliffs.</figcaption>
     </figure>
   </div>
 
   <figure class="plate">
-    <img src="/images/life/three-peaks-morning-1200.jpg" srcset="/images/life/three-peaks-morning-1200.jpg 1200w, /images/life/three-peaks-morning.jpg 2000w" sizes="(min-width: 1296px) 1200px, 100vw" width="1200" height="900" alt="Three sandstone peaks above the trees in Zion Canyon under a streaked sky" loading="lazy" />
+    <img
+      src="/images/life/three-peaks-morning-1200.jpg"
+      srcset="/images/life/three-peaks-morning-1200.jpg 1200w, /images/life/three-peaks-morning.jpg 2000w"
+      sizes="(min-width: 1296px) 1200px, 100vw"
+      width="1200"
+      height="900"
+      alt="Three sandstone peaks above the trees in Zion Canyon under a streaked sky"
+      loading="lazy"
+    />
     <figcaption>Zion, early.</figcaption>
   </figure>
 
   <section class="closing" aria-labelledby="write-title">
     <figure class="cap">
-      <img src="/images/life/last-light-on-the-cap-1200.jpg" srcset="/images/life/last-light-on-the-cap-1200.jpg 900w, /images/life/last-light-on-the-cap.jpg 1500w" sizes="(min-width: 760px) 340px, 100vw" width="900" height="1200" alt="The last of the sun on the top of a sandstone peak" loading="lazy" />
+      <img
+        src="/images/life/last-light-on-the-cap-1200.jpg"
+        srcset="/images/life/last-light-on-the-cap-1200.jpg 900w, /images/life/last-light-on-the-cap.jpg 1500w"
+        sizes="(min-width: 760px) 340px, 100vw"
+        width="900"
+        height="1200"
+        alt="The last of the sun on the top of a sandstone peak"
+        loading="lazy"
+      />
       <figcaption>Sun on the cap.</figcaption>
     </figure>
     <div>
+      <span class="eyebrow">Correspondence</span>
       <h2 id="write-title">Write to me</h2>
       <p class="write-line"><a href="mailto:cody@seba.health">cody@seba.health</a>. I answer.</p>
       <figure class="truck">

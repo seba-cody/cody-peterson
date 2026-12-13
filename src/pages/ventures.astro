@@ -1,0 +1,158 @@
+---
+import Base from '../layouts/Base.astro';
+
+const webPageSchema = {
+  '@type': 'CollectionPage',
+  name: 'Companies & Platforms — Cody Peterson',
+  mainEntity: [
+    { '@id': 'https://www.cityseamless.com/#organization' },
+    { '@id': 'https://cityseamlessroofing.com/#organization' },
+    { '@id': 'https://cityseamlesspatiocovers.com/#organization' },
+    { '@id': 'https://702alliance.com/#organization' },
+    { '@id': 'https://www.seba.health/#organization' },
+    { '@id': 'https://logoi.health/#organization' },
+    { '@id': 'https://sebas.health/#organization' },
+  ],
+};
+
+const breadcrumb = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.cody-peterson.com/' },
+    { '@type': 'ListItem', position: 2, name: 'Ventures', item: 'https://www.cody-peterson.com/ventures/' },
+  ],
+};
+---
+<Base
+  title="Companies & Platforms"
+  description="Operating home-service companies and source-anchored depth psychology and philology platforms founded by Cody Peterson: City Seamless, 702 Alliance, Seba.Health, Logoi, and Sebas."
+  webPageSchema={webPageSchema}
+  jsonLd={breadcrumb}
+>
+
+  <div class="page-header">
+    <div class="page-header-inner">
+      <span class="eyebrow">Wing II · Operations &amp; Infrastructure</span>
+      <h1>Companies &amp; platforms.</h1>
+      <p class="subtitle">What I build and operate alongside the writing—from rain gutters and vetted trade networks in Las Vegas to open depth-psychology and ancient-language tools.</p>
+      <nav class="page-jumps" aria-label="On this page">
+        <a href="#operating-companies">Operating companies</a>
+        <a href="#platforms">Depth psychology &amp; philology</a>
+        <a href="#ethos">How the work fits</a>
+      </nav>
+    </div>
+  </div>
+
+  <section class="section" id="operating-companies" aria-labelledby="operating-title">
+    <div class="section-inner">
+      <header class="section-header">
+        <span class="eyebrow">I. Trades &amp; Local Networks</span>
+        <h2 id="operating-title">Operating companies.</h2>
+        <p>Grounded service businesses in the Las Vegas Valley and regional infrastructure for independent local owners.</p>
+      </header>
+
+      <div>
+        <article class="venture-feature">
+          <figure class="venture-feature-media">
+            <img src="/images/life/city-seamless-truck-1000.jpg" width="750" height="1000" alt="The City Seamless work truck in Las Vegas" loading="eager" />
+            <figcaption>Las Vegas Valley operations.</figcaption>
+          </figure>
+          <div class="venture-feature-body">
+            <span class="venture-meta">Founded 2019 · Las Vegas &amp; Henderson, NV</span>
+            <h3>City Seamless</h3>
+            <p>Started as one truck and a gutter machine in early sobriety, City Seamless now operates across three exterior-home divisions in the Las Vegas Valley. I still handle the sales in the field, while in-house AI agents run phone reception, estimate scheduling, proposal generation, material ordering, permitting, and job-cost tracking.</p>
+            <ul class="venture-sublist">
+              <li>
+                <a href="https://www.cityseamless.com/" target="_blank" rel="noopener">City Seamless Rain Gutter</a>
+                <span>Seamless aluminum gutters &amp; drainage</span>
+              </li>
+              <li>
+                <a href="https://cityseamlessroofing.com/" target="_blank" rel="noopener">City Seamless Roofing</a>
+                <span>Residential roof repair &amp; replacement</span>
+              </li>
+              <li>
+                <a href="https://cityseamlesspatiocovers.com/" target="_blank" rel="noopener">City Seamless Patio Covers</a>
+                <span>Custom desert shade &amp; aluminum covers</span>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="venture-card">
+          <span class="venture-meta">Vetted Local Infrastructure · Las Vegas &amp; Expanding</span>
+          <h3>702 Alliance &amp; The Alliance Network</h3>
+          <p>A free, hand-vetted register of locally owned businesses across the Las Vegas Valley—702 numbered seats, one per independent owner. Built out of City Seamless because good tradespeople and small operators are routinely buried by national lead aggregators. The Alliance Network extends the same verified, city-by-city model into additional metros with clean structured data and real owner interviews.</p>
+          <div class="venture-links">
+            <a href="https://702alliance.com/" target="_blank" rel="noopener">Visit 702 Alliance &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="platforms" aria-labelledby="platforms-title">
+    <div class="section-inner">
+      <header class="section-header">
+        <span class="eyebrow">II. Research &amp; Public Tools</span>
+        <h2 id="platforms-title">Depth psychology &amp; philology.</h2>
+        <p>Distinct public platforms and companion research houses, each with a clear job and clear boundaries.</p>
+      </header>
+
+      <div class="venture-grid venture-grid-2">
+        <article class="venture-card">
+          <span class="venture-meta">Not-for-profit basis · Live</span>
+          <h3>Seba.Health</h3>
+          <p>A public platform for depth psychology bringing together a practitioner directory, dream symbolism and journaling tools (including the Seba Dreams iOS app), and Sebastian—an AI guide for exploratory conversations about dreams and images. Sebastian is an exploratory study tool, not clinical care.</p>
+          <div class="venture-links">
+            <a href="https://www.seba.health/" target="_blank" rel="noopener">Visit Seba.Health &rarr;</a>
+            <a href="https://www.seba.health/about/editor/" rel="me noopener" target="_blank">Editor profile</a>
+          </div>
+        </article>
+
+        <article class="venture-card">
+          <span class="venture-meta">Research Hub · Live</span>
+          <h3>Logoi</h3>
+          <p>A source-anchored ancient-language research hub and philological workbench covering Greek, Latin, Hebrew, and classical corpora. Built directly out of my Homeric research so every word study, etymology trace, and passage lookup stays tied to its named edition and line number.</p>
+          <div class="venture-links">
+            <a href="https://logoi.health/" target="_blank" rel="noopener">Visit Logoi &rarr;</a>
+            <a href="/research/#datasets">Published Homer datasets</a>
+          </div>
+        </article>
+
+        <article class="venture-card">
+          <span class="venture-meta">Field Journal · Live</span>
+          <h3>Sebas</h3>
+          <p>A separate, long-horizon journal following my path through Jungian analysis, undergraduate psychology at the University of Utah, and graduate clinical counseling training at Adams State University (fall 2027) toward future clinical practice. It is a personal training journal, not a clinical service.</p>
+          <div class="venture-links">
+            <a href="https://sebas.health/" rel="me noopener" target="_blank">Visit Sebas &rarr;</a>
+          </div>
+        </article>
+
+        <article class="venture-card">
+          <span class="venture-meta">Sister Research Houses · Live</span>
+          <h3>Mythoi &amp; Historiai</h3>
+          <p>Companion primary-source tools built on the same provenance standard as Logoi: <em>Mythoi</em> tracks comparative myth motifs and narrative traditions back to source texts, while <em>Historiai</em> organizes classical historical sources with verifiable citations.</p>
+          <div class="venture-links">
+            <a href="https://mythoi.health/" target="_blank" rel="noopener">Mythoi</a>
+            <a href="https://historiai.health/" target="_blank" rel="noopener">Historiai</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ethos" aria-labelledby="ethos-title">
+    <div class="section-inner research-intro">
+      <div>
+        <span class="eyebrow">III. Boundaries &amp; Independence</span>
+        <h2 id="ethos-title">How the two wings fit.</h2>
+      </div>
+      <div class="prose">
+        <p>Working with my hands funds my independence. City Seamless keeps both feet on concrete and gives me the freedom to publish open-access research and build free public tools without institutional gatekeepers or venture-capital pressure.</p>
+        <p>Each property keeps its own boundaries clean. Practitioners listed in the Seba.Health directory speak for themselves and do not endorse my scholarly arguments or AI tools. None of these sites offer licensed clinical treatment today. For inquiries about partnerships, trade networks, speaking, or research collaboration, write directly to <a href="mailto:cody@seba.health">cody@seba.health</a>.</p>
+      </div>
+    </div>
+  </section>
+
+</Base>

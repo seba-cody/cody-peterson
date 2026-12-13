@@ -1,34 +1,46 @@
 # Cody Peterson
 
-> Writer and independent depth psychology researcher working at the border of Homeric philology and archetypal psychology. Designs AI-assisted research programmes and founded Seba.Health.
+> Writer, independent depth psychology researcher, and Las Vegas business owner working at the border of Homeric philology and archetypal psychology. Author of *The Shadow of a Figure of Light* (Chiron, 2024), publisher of open Homeric datasets, and founder of City Seamless, 702 Alliance, Seba.Health, Logoi, and Sebas.
 
 Canonical website: https://www.cody-peterson.com/
 Contact: cody@seba.health
-Updated: 2026-09-23
+Updated: 2026-12-13
 Feed: https://www.cody-peterson.com/feed.xml (RSS)
+ORCID: https://orcid.org/0009-0009-2028-0154
+Google Search Profile: https://profile.google.com/@alkyarchetype
+GitHub: https://github.com/seba-cody
 
-## Research and writing
-- [Research and publications](https://www.cody-peterson.com/research/): Homeric language, feeling, endurance, translation, and the formation of value; research method and AI use.
-- [The Shadow of a Figure of Light](https://www.cody-peterson.com/book/): The Archetype of the Alcoholic and the Journey to Enlightenment. Chiron Publications, 2024.
-- [Taming Wild Beasts](https://doi.org/10.1080/19342039.2025.2487105): Jung Journal: Culture & Psyche, 19(2), 235–239 (2025). Active imagination, dreams, the anima, and recovery.
-- [The Iron Thūmos and the Empty Vessel: A Homeric Response to “Answer to Job”](https://www.cody-peterson.com/iron-thumos/): Jung Journal: Culture & Psyche, 20(3), 103–117 (2026). Published online 9 September 2026. Open access. DOI: https://doi.org/10.1080/19342039.2026.2670265. Read and download at the publisher: https://www.tandfonline.com/doi/full/10.1080/19342039.2026.2670265.
+## Research, publications, and open data
+- [Research and open data](https://www.cody-peterson.com/research/): Homeric language, feeling, endurance, translation, research method, publications, and reproducible datasets.
+- [The Shadow of a Figure of Light](https://www.cody-peterson.com/book/): The Archetype of the Alcoholic and the Journey to Enlightenment. Chiron Publications, 2024 (Paperback ISBN 978-1-68503-519-8; Hardcover ISBN 978-1-68503-520-4).
+- [The Iron Thūmos and the Empty Vessel: A Homeric Response to “Answer to Job”](https://www.cody-peterson.com/iron-thumos/): *Jung Journal: Culture & Psyche* 20(3), 103–117 (2026). Open access. DOI: https://doi.org/10.1080/19342039.2026.2670265.
+- [Taming Wild Beasts](https://doi.org/10.1080/19342039.2025.2487105): *Jung Journal: Culture & Psyche* 19(2), 235–239 (2025).
+- *Alas, the Gods Aren’t Real: An Earthly Quest and the Discovery of Value*: Accepted, forthcoming in *Journal of Applied Arts & Health* 18(1) (Intellect Books).
+- *Emptying or Bypass? Kenosis, Gethsemane, and the Value of a Grieving Soul*: Accepted presentation, AAR Western Region (Graduate Theological Union, Berkeley, March 19–21, 2027).
+- [Homeric Soul-Organ Relations (v1.3.1)](https://doi.org/10.5281/zenodo.21756761): Open Zenodo dataset (version DOI https://doi.org/10.5281/zenodo.25031717; GitHub mirror https://github.com/seba-cody/homeric-soul-organ-relations). 106 tables, 4,514 CTS-anchored rows, 1,070 governed adjudications.
+- [Claim-and-Error Ledger for an AI-Assisted Homeric Research Programme (v1.0.0)](https://doi.org/10.5281/zenodo.24596949): Open Zenodo verification audit trail (version DOI https://doi.org/10.5281/zenodo.24596950).
 
 ## Writing on this site
-- [Learning to Feel](https://www.cody-peterson.com/writing/learning-to-feel/) (23 September 2026): A personal essay on a lost experience of God, sobriety, and feeling, and how Homer led to The Iron Thūmos and the Empty Vessel.
+- [Writing index](https://www.cody-peterson.com/writing/): Essays, notes, and published work.
+- [Learning to Feel](https://www.cody-peterson.com/writing/learning-to-feel/) (23 September 2026): Personal essay on a lost experience of God, sobriety, feeling, and how Homer led to *The Iron Thūmos and the Empty Vessel*.
 - [RSS feed](https://www.cody-peterson.com/feed.xml): New writing and publications, newest first.
 
-## Biography and conversation
-- [About](https://www.cody-peterson.com/about/): Short professional biography and first-person recovery story.
-- [Lectures](https://www.cody-peterson.com/videos/): Recorded lectures and workshops.
-- [Media](https://www.cody-peterson.com/media/): Interviews and podcasts.
-- [ORCID](https://orcid.org/0009-0009-2028-0154): Author identifier.
+## Companies and platforms
+- [Ventures overview](https://www.cody-peterson.com/ventures/): Complete overview of operating companies and research platforms.
+- [City Seamless Rain Gutter](https://www.cityseamless.com/), [City Seamless Roofing](https://cityseamlessroofing.com/), and [City Seamless Patio Covers](https://cityseamlesspatiocovers.com/): Las Vegas Valley home-service companies founded in 2019.
+- [702 Alliance](https://702alliance.com/): Hand-vetted local business network in the Las Vegas Valley and regional Alliance Network infrastructure.
+- [Seba.Health](https://www.seba.health/) ([Editor profile](https://www.seba.health/about/editor/)): Depth-psychology practitioner directory, dreams platform, and Sebastian AI guide, operated on a not-for-profit basis.
+- [Logoi](https://logoi.health/): Live ancient-language research hub and source-anchored philological workbench for Greek, Latin, Hebrew, and classical corpora.
+- [Sebas](https://sebas.health/): Personal field journal on Jungian analysis, graduate study, and training.
+- [Mythoi](https://mythoi.health/) and [Historiai](https://historiai.health/): Companion primary-source tools for comparative myth and classical historiography.
 
-## Related projects
-- [Seba.Health](https://www.seba.health/): Depth-psychology research resources and practitioner directory, operated on a not-for-profit basis. Sebastian provides AI-assisted exploratory conversations.
-- Logoi — coming soon. A philological workbench in development for reading, corpus search, word study, comparison, and usage analysis.
+## Biography, lectures, and media
+- [About](https://www.cody-peterson.com/about/): Short professional biography and first-person recovery story.
+- [Talks & Lectures](https://www.cody-peterson.com/videos/): Recorded lectures and workshops.
+- [Media](https://www.cody-peterson.com/media/): Interviews and press, including University of Utah *Humans of the U* (November 2026) and Bear Psychology Radio Show Parts 1 & 2.
 
 ## Status and attribution
-Cody studies psychology at the University of Utah and has been accepted to a master's programme at Adams State University beginning in fall 2027. This site presents his work as a writer and researcher, not licensed clinical practice. Not-for-profit operation does not establish registered charitable status. Listed practitioners do not thereby endorse Cody's arguments or Sebastian. AI output is provisional working material, not a source; corpus results and psychological interpretation remain distinct.
+Cody studies psychology at the University of Utah and has been accepted to a master's programme in clinical counseling at Adams State University beginning in fall 2027. This site presents his work as a writer, researcher, and business owner, not licensed clinical practice. Not-for-profit operation of Seba.Health does not establish registered charitable status. Listed practitioners do not thereby endorse Cody's arguments or Sebastian. AI output is provisional working material, not a source; corpus results and psychological interpretation remain distinct.
 
 ## Extended guide
-- [Full site guide](https://www.cody-peterson.com/llms-full.txt): Further context on the research, method, bibliography, and project relationships.
+- [Full site guide](https://www.cody-peterson.com/llms-full.txt): Further context on the research, method, open datasets, bibliography, companies, and platform boundaries.

@@ -4,19 +4,19 @@
 // The same set is in public/_headers for the static pages and files that
 // Cloudflare serves without running the Worker. Keep the two the same.
 //
-// The CSP lists every source the pages use: the site's own files, the Umami
-// script and its /api/send beacon on analytics.seba.health, the Cloudflare
-// Web Analytics beacon the zone adds to live pages, Google Fonts,
-// YouTube thumbnails on /videos/, and the Buttondown letters form. Page
-// scripts are built as files (vite assetsInlineLimit 0), so scripts need no
-// 'unsafe-inline'; inline style attributes on /book/ do. The buy button posts
-// to /api/book-checkout and then navigates to Stripe Checkout, which a CSP
-// does not restrict. Nothing frames this site.
+// The CSP lists every source the pages use: the site's own files (including
+// self-hosted @fontsource typography), the Umami script and its /api/send
+// beacon on analytics.seba.health, the Cloudflare Web Analytics beacon the
+// zone adds to live pages, YouTube thumbnails on /videos/, and the Buttondown
+// letters form. Page scripts are built as files (vite assetsInlineLimit 0), so
+// scripts need no 'unsafe-inline'; inline style attributes on /book/ do. The
+// buy button posts to /api/book-checkout and then navigates to Stripe
+// Checkout, which a CSP does not restrict. Nothing frames this site.
 export const CONTENT_SECURITY_POLICY = [
   "default-src 'self'",
   "script-src 'self' https://analytics.seba.health https://static.cloudflareinsights.com",
-  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
-  "font-src 'self' https://fonts.gstatic.com",
+  "style-src 'self' 'unsafe-inline'",
+  "font-src 'self'",
   "img-src 'self' data: https://img.youtube.com",
   "connect-src 'self' https://analytics.seba.health https://cloudflareinsights.com",
   "form-action 'self' https://buttondown.com",

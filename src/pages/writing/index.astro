@@ -1,0 +1,109 @@
+---
+import Base from '../../layouts/Base.astro';
+import { learningToFeel } from '../../data/posts';
+import { ironThumos } from '../../data/iron-thumos';
+
+const webPageSchema = {
+  '@type': 'CollectionPage',
+  name: 'Writing & Essays — Cody Peterson',
+  author: { '@id': 'https://www.cody-peterson.com/#person' },
+};
+
+const breadcrumb = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.cody-peterson.com/' },
+    { '@type': 'ListItem', position: 2, name: 'Writing', item: 'https://www.cody-peterson.com/writing/' },
+  ],
+};
+---
+<Base
+  title="Writing"
+  description="Essays, behind-the-paper notes, and published articles by Cody Peterson on recovery, Homer, endurance, and depth psychology."
+  webPageSchema={webPageSchema}
+  jsonLd={breadcrumb}
+>
+
+  <div class="page-header">
+    <div class="page-header-inner">
+      <span class="eyebrow">Essays, Notes &amp; Published Pieces</span>
+      <h1>Writing.</h1>
+      <p class="subtitle">Personal essays behind the scholarship, alongside links to published journal articles and forthcoming work.</p>
+      <nav class="page-jumps" aria-label="On this page">
+        <a href="#essays">Essays on this site</a>
+        <a href="#journal-work">Journal articles &amp; forthcoming</a>
+        <a href="/feed.xml">RSS feed</a>
+      </nav>
+    </div>
+  </div>
+
+  <section class="section" id="essays" aria-labelledby="essays-title">
+    <div class="section-inner">
+      <header class="section-header">
+        <span class="eyebrow">I. On This Site</span>
+        <h2 id="essays-title">Essays &amp; notes.</h2>
+        <p>Long-form pieces written here, tracing how personal experience leads into research questions. Subscribe via <a href="/feed.xml">RSS</a> or Letters below.</p>
+      </header>
+
+      <ul class="writing-ledger">
+        <li class="writing-item">
+          <span class="writing-item-meta">23 September 2026 · Essay</span>
+          <h3><a href={`/writing/${learningToFeel.slug}/`}>{learningToFeel.title}</a></h3>
+          <p>{learningToFeel.summary}</p>
+          <div class="writing-item-links">
+            <a href={`/writing/${learningToFeel.slug}/`}>Read essay &rarr;</a>
+            <a href="/iron-thumos/">Companion journal paper</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="journal-work" aria-labelledby="journal-work-title">
+    <div class="section-inner">
+      <header class="section-header">
+        <span class="eyebrow">II. In Print &amp; Forthcoming</span>
+        <h2 id="journal-work-title">Journal articles &amp; book.</h2>
+        <p>Peer-reviewed essays and book-length work. Full bibliography and open datasets live on the <a href="/research/">Research page</a>.</p>
+      </header>
+
+      <ul class="writing-ledger">
+        <li class="writing-item">
+          <span class="writing-item-meta">Accepted · Forthcoming · Journal of Applied Arts &amp; Health 18(1)</span>
+          <h3>Alas, the Gods Aren’t Real: An Earthly Quest and the Discovery of Value</h3>
+          <p>An autobiographical art-based research essay following thirty years through religion, drugs, and Alcoholics Anonymous to the mortal condition of feeling and value in Homer. Publication details and publisher links will be posted here once the issue releases.</p>
+          <div class="writing-item-links">
+            <a href="/research/#forthcoming">Forthcoming details</a>
+          </div>
+        </li>
+        <li class="writing-item">
+          <span class="writing-item-meta">9 September 2026 · Open Access · Jung Journal 20(3), 103–117</span>
+          <h3><a href="/iron-thumos/">{ironThumos.title}: {ironThumos.subtitle}</a></h3>
+          <p>Why does Odysseus turn down immortality? Reads Homer’s language of endurance and soul-organs alongside Jung’s <em>Answer to Job</em>.</p>
+          <div class="writing-item-links">
+            <a href={`https://doi.org/${ironThumos.doi}`} target="_blank" rel="noopener">Read free at Taylor &amp; Francis &rarr;</a>
+            <a href="/iron-thumos/">Essay overview</a>
+          </div>
+        </li>
+        <li class="writing-item">
+          <span class="writing-item-meta">3 April 2025 · Jung Journal 19(2), 235–239</span>
+          <h3><a href="https://doi.org/10.1080/19342039.2025.2487105" target="_blank" rel="noopener">Taming Wild Beasts</a></h3>
+          <p>Active imagination, dreams, and the anima: a personal inquiry into the archetype of the Alcoholic and the alchemical images of recovery.</p>
+          <div class="writing-item-links">
+            <a href="https://doi.org/10.1080/19342039.2025.2487105" target="_blank" rel="noopener">Read at the journal &rarr;</a>
+          </div>
+        </li>
+        <li class="writing-item">
+          <span class="writing-item-meta">2024 · Book · Chiron Publications</span>
+          <h3><a href="/book/">The Shadow of a Figure of Light</a></h3>
+          <p><em>The Archetype of the Alcoholic and the Journey to Enlightenment.</em> Jung, Bill Wilson, and the Twelve Steps written from inside recovery.</p>
+          <div class="writing-item-links">
+            <a href="/book/">About &amp; signed copies &rarr;</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</Base>

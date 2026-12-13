@@ -1,16 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
 import { ironThumos } from '../data/iron-thumos';
-const jsonLd = {
-  '@context': 'https://schema.org', '@type': 'WebPage',
-  '@id': 'https://www.cody-peterson.com/iron-thumos/#webpage',
-  url: 'https://www.cody-peterson.com/iron-thumos/',
+const webPageSchema = {
   name: `${ironThumos.title} — Cody Peterson`,
   about: { '@id': `https://doi.org/${ironThumos.doi}` },
   author: { '@id': 'https://www.cody-peterson.com/#person' },
 };
 ---
-<Base title="The Iron Thūmos and the Empty Vessel" description="Cody Peterson’s open-access Jung Journal essay on Homer, endurance, and Jung’s Answer to Job. Read the published article or download the PDF at Taylor & Francis." jsonLd={jsonLd}>
+<Base title="The Iron Thūmos and the Empty Vessel" description="Cody Peterson’s open-access Jung Journal essay on Homer, endurance, and Jung’s Answer to Job. Read the published article or download the PDF at Taylor & Francis." webPageSchema={webPageSchema}>
   <header class="page-header essay-header">
     <div class="page-header-inner essay-title-page">
       <div class="essay-title-main">
